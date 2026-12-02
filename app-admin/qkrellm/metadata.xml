@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<upstream>
+		<remote-id type="github">ferion11/qkrellm</remote-id>
+		<bugs-to>https://github.com/ferion11/qkrellm/issues</bugs-to>
+	</upstream>
+	<use>
+		<flag name="cpufreq">Build and install the cpufreq plugin: average CPU frequency (P-cores and E-cores on hybrid CPUs)</flag>
+		<flag name="moon">Build and install the moon plugin: the moon's phase as a picture</flag>
+		<flag name="ping">Build and install the ping plugin: round-trip time to configured hosts (unprivileged ICMP)</flag>
+	</use>
+</pkgmetadata>
