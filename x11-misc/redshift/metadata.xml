@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<use>
+		<flag name="geoclue">Control dependency on <pkg>app-misc/geoclue</pkg></flag>
+	</use>
+	<upstream>
+		<remote-id type="github">ferion11/redshift</remote-id>
+	</upstream>
+</pkgmetadata>
