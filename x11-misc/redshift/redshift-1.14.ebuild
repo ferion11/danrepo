@@ -15,6 +15,7 @@ KEYWORDS="amd64 x86"
 IUSE="geoclue gtk nls"
 
 COMMON_DEPEND="
+	>=dev-libs/wayland-1.20
 	>=x11-libs/libX11-1.4
 	x11-libs/libXxf86vm
 	x11-libs/libxcb:=
@@ -34,6 +35,7 @@ DEPEND="${COMMON_DEPEND}"
 # gettext is always needed by eautoreconf
 BDEPEND="
 	>=dev-util/intltool-0.50
+	dev-util/wayland-scanner
 	sys-devel/gettext
 	virtual/pkgconfig
 "
@@ -55,6 +57,7 @@ src_configure() {
 		--enable-drm \
 		--enable-randr \
 		--enable-vidmode \
+		--enable-wayland \
 		--disable-wingdi \
 		\
 		--disable-corelocation \
