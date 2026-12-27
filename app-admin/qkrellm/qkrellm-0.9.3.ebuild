@@ -13,11 +13,18 @@ RESTRICT="primaryuri"
 LICENSE="GPL-3+"
 SLOT="0"
 KEYWORDS="amd64 x86"
-IUSE="-cpufreq -examples -moon -ping -test"
+IUSE="-cpufreq -examples -moon -ping -test -wayland"
 RESTRICT="!test? ( test )"
 
-DEPEND="dev-qt/qtbase:6[gui,widgets]"
+DEPEND="
+	dev-qt/qtbase:6[gui,widgets]
+	wayland? (
+		dev-libs/wayland
+		kde-plasma/layer-shell-qt:6
+	)
+"
 RDEPEND="${DEPEND}"
+BDEPEND="wayland? ( virtual/pkgconfig )"
 
 src_configure() {
 	local mycmakeargs=(
@@ -32,6 +39,7 @@ src_configure() {
 		-DQKRELLM_PLUGIN_MOON=$(usex moon)
 		-DQKRELLM_PLUGIN_PING=$(usex ping)
 		-DQKRELLM_INSTALL_EXAMPLES=$(usex examples)
+		-DQKRELLM_WAYLAND=$(usex wayland)
 	)
 	cmake_src_configure
 }
