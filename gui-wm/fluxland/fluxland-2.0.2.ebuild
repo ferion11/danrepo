@@ -81,10 +81,6 @@ src_prepare() {
 				meson.build || die
 		fi
 	done
-
-	# This test checks the stubs used without AT-SPI, and doesn't build with it
-	sed -i -e "/files('test_atspi_bridge.c'/a c_args: ['-UWM_HAS_ATSPI']," \
-		tests/meson.build || die
 }
 
 src_configure() {
