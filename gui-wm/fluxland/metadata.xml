@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<upstream>
+		<remote-id type="github">ferion11/fluxland</remote-id>
+		<bugs-to>https://github.com/ferion11/fluxland/issues</bugs-to>
+	</upstream>
+	<use>
+		<flag name="gdk-pixbuf">Support XPM, JPEG and BMP pixmaps in styles through <pkg>x11-libs/gdk-pixbuf</pkg></flag>
+		<flag name="libei">Enable emulated input (XTest) for X11 programs using <pkg>dev-libs/libei</pkg></flag>
+	</use>
+</pkgmetadata>
