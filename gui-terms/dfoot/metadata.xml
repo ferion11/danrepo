@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<use>
+		<flag name="grapheme-clustering">Enable grapheme clustering support</flag>
+		<flag name="utempter">Enable utmp support via <pkg>sys-libs/libutempter</pkg></flag>
+	</use>
+	<upstream>
+		<bugs-to>https://github.com/ferion11/dfoot/issues</bugs-to>
+		<changelog>https://github.com/ferion11/dfoot/blob/master/CHANGELOG.md</changelog>
+		<remote-id type="github">ferion11/dfoot</remote-id>
+	</upstream>
+</pkgmetadata>
