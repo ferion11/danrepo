@@ -14,7 +14,7 @@ SRC_URI="https://github.com/ferion11/fluxland/archive/v${PV}.tar.gz -> ${P}.tar.
 # CC-*: some of the bundled styles
 LICENSE="MIT CC-BY-NC-SA-1.0 CC-BY-SA-3.0"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="amd64 ~x86"
 IUSE="accessibility elogind gdk-pixbuf libei systemd test X"
 # The system tray and the AT-SPI bridge use sd-bus, from elogind or systemd
 REQUIRED_USE="
